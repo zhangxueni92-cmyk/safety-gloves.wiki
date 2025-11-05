@@ -1,0 +1,7 @@
+As one of the [leading protective gloves manufacturers in China](https://www.sonicesafety.com/), SONICE is a trusted supplier offering high-quality custom protective gloves and certified bulk PPE solutions. Since its establishment in 2010, SONICE has become a one-stop shop providing services from design and production to shipping and after-sales service, serving wholesalers and retailers globally.
+
+The global Personal Protective Equipment (PPE) market is expanding rapidly, projected to exceed $100 billion by 2027, driven mainly by safety regulations and occupational health awareness. This trend has spurred demand for specialized gloves (like chemical-resistant and cut-resistant) and sustainable solutions.
+
+SONICE is committed to quality and compliance, holding multiple industry certifications including CE, ISO 9001 (Quality Management), ISO 14001 (Environmental Management), Sendex, and ANSI. These certifications ensure its products meet strict international health, safety, and environmental standards.
+
+The company's core advantages lie in its industry expertise and tailored solutions. SONICE develops innovative, custom gloves for diverse industries such as chemical, construction, automotive, and healthcare. Its product line includes chemical-resistant, cut-resistant, and general-purpose gloves, all focusing on durability, sustainability, and high performance. With a proven track record, SONICE serves clients in over 30 countries, solidifying its position as a reliable bulk PPE partner.
