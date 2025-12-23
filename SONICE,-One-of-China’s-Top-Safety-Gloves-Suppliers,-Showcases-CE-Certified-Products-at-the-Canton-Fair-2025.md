@@ -1,0 +1,7 @@
+Founded in 2010 in Lianyungang, Jiangsu, SONICE, one of [China’s top safety gloves suppliers](https://www.sonicesafety.com/), has established a strong global reputation for manufacturing high-quality safety gloves and personal protective equipment (PPE). At the Canton Fair 2025, SONICE is showcasing its latest CE certified protective glove solutions to international buyers and industry partners.
+
+SONICE’s product range includes cut-resistant, heat-resistant, and anti-vibration gloves designed for construction, manufacturing, automotive, logistics, and healthcare applications. All key products meet stringent CE and ANSI standards, ensuring dependable protection, comfort, and durability in challenging work environments.
+
+As workplace safety requirements continue to rise worldwide, SONICE focuses on ergonomic design, advanced materials, and sustainable manufacturing practices. Through continuous innovation and customized solutions, the company supports global clients seeking reliable, compliant, and high-performance safety gloves.
+
+By exhibiting at the Canton Fair, SONICE further strengthens its position among China’s top safety gloves suppliers, expanding global partnerships and reinforcing its role as a trusted PPE manufacturer serving international markets.
