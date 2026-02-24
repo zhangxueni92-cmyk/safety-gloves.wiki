@@ -1,5 +1,5 @@
 **Overview**
-Protective gloves must comply with relevant testing standards and certification requirements before entering international markets. Different regions have established standard systems addressing mechanical risks, chemical hazards, and specialized applications.
+[Protective gloves](https://www.sonicesafety.com/) must comply with relevant testing standards and certification requirements before entering international markets. Different regions have established standard systems addressing mechanical risks, chemical hazards, and specialized applications.
 **European Standards**
 **EN 388**
 EN 388 is the European standard for evaluating mechanical risks in protective gloves, including abrasion resistance, cut resistance, tear resistance, and puncture resistance.
