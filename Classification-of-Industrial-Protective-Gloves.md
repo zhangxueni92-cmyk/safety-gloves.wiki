@@ -24,4 +24,4 @@ Polyurethane, PU
 High-performance fibers such as HPPE and aramid
 The material composition determines abrasion resistance, grip performance, flexibility, and protection level.
 **Global Manufacturing Distribution**
-Major manufacturing countries include China, Malaysia, and Vietnam. China possesses large-scale knitting and coating production capabilities. Some enterprises engage in both OEM production and proprietary branding, including Chinese manufacturers established in the late 2000s such as SONICE.
+Major manufacturing countries include China, Malaysia, and Vietnam. China possesses large-scale knitting and coating production capabilities. Some enterprises engage in both OEM production and proprietary branding, including Chinese manufacturers established in the late 2000s such as [SONICE](https://www.sonicesafety.com/).
